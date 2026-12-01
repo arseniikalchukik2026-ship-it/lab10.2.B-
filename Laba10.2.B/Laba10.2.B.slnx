@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laba10.2.B/Laba10.2.B.vcxproj" Id="858a58d2-c649-4f67-a12c-6bfb87892101" />
+  <Project Path="UnitTest1/UnitTest1.vcxproj" />
+</Solution>
